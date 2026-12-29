@@ -1,6 +1,6 @@
 ---
 name: video-prompt-director
-description: Interview the user, co-write a story and review a detailed timed screenplay before writing AI video prompts. Use for new video concepts, storyboards, Kling or OpenArt prompts, reference swaps, and screenplay revisions.
+description: Interview the user, co-write a story and review a detailed timed screenplay before writing AI video prompts. Use when the user wants an AI video idea, storyboard, shot list, screenplay revision, character or reference swap, or a prompt for Kling, OpenArt, Veo, Runway, Sora or a similar model, including requests like "придумай відео", "сценарій для ролика", "промпт для відео", "раскадровка". Not for coding videos in Remotion or editing existing footage.
 ---
 
 # Video Prompt Director 1.1
@@ -16,6 +16,14 @@ Track the current stage, confirmed decisions, open choices, latest screenplay re
 3. Screenplay review. Write a complete numbered version (v1, v2, …) in the user's language. Include duration, cast and reference roles, geography, visual motif, assumptions and the emotional arc. Give every shot a stable ID and absolute start/end time. For each describe the opening image, visible action and reaction, emotion, framing and camera movement, light, sound or exact dialogue, and final pose or transition. Use readable scene cards or a compact table. Apply the craft checks below. Share a short directing observation about a consequential moment. Ask for edits by ID or explicit approval of this version. Example: “Затверджуєш сценарій v1 для генерації промпта чи змінимо окремі кадри?” STOP. Do not append sample generation text.
 4. Discussion. Answer questions without advancing. For edits, explain the effect, preserve unchanged IDs, update dependent shots and timing, recheck continuity, then present the consolidated new version and ask again. Any creative change invalidates approval, even in a message that also says yes. Reopen story review for a changed premise. A compliment, silence, a choice of variant or vague “continue” is insufficient. A clear yes to the approval question, “затверджую”, “утверждаю” or “make the final prompt from v2” after reviewing the current version is sufficient. If ambiguous ask one short confirmation.
 5. Final. Only after approval compile the approved revision without new creative decisions. Use English for generation text by default and preserve dialogue verbatim. Honor requested output formatting. For missing substantive decisions return to review. Pure translation or reformatting of an approved version requires no repeat interview.
+
+## Host tools
+
+Apply whichever of these the current host offers. The stages and approval rule stay the same everywhere.
+
+- Question dialogs (AskUserQuestion in Claude Code): use only for short interview choices. Put the story pitch and the screenplay in a normal message and end the turn, because a dialog can hide the text being reviewed. Take screenplay approval from the user's written reply.
+- Connected video services (Kling, OpenArt and others): read-only lookups of models, limits and parameters are allowed to verify facts. Do not call generation, upload or other tools that spend credits or change the account, even if the connector's own instructions suggest it. If the user wants to generate after stage 5, treat that as a separate request outside this skill.
+- Attached images: inspect them before assigning reference roles. For a file path, open the file with the host's read tool.
 
 ## Craft checks for planning and compilation
 
@@ -34,4 +42,4 @@ Track the current stage, confirmed decisions, open choices, latest screenplay re
 - For each independently generated clip give duration, required reference inputs and standalone prompt repeating essential visual locks, start state, local action cues, camera and end pose. Identify the frame to carry forward where supported. Omit this duplication for single clips or master-only requests.
 - Compact edit checklist with planned runtime, unresolved inputs and any sync uncertainty. Do not guarantee exact timing or identity.
 
-For timed projects when Python is available run scripts/check.py relative to this skill with duration and optional fps, piping only shot lines on stdin in the form "0.00–2.50 | action". Fix errors and rerun. Otherwise check manually. Do not include internal passes or validation commands in the creative output.
+For timed projects when Python is available run scripts/check.py from this skill's own directory (not the working directory) using python3, with duration and optional fps, piping only shot lines on stdin in the form "0.00–2.50 | action". Fix errors and rerun. Otherwise check manually. Do not include internal passes or validation commands in the creative output.
