@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Director"
+  short_description: "Interview, review scenes, then write approved video prompts"
+  default_prompt: "Use $video-prompt-director to interview me and discuss a detailed screenplay. Wait for my approval before writing prompts."
