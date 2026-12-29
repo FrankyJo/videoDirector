@@ -23,6 +23,16 @@ for line in sys.stdin:
         sys.exit(f"Shot {count}: expected start {end}, got {a}")
     if frame(b)<=frame(a):
         sys.exit(f"Shot {count}: no playable frames")
+    previous = frame(a) - 1
+    for token in re.findall(r'(?<!\S)@(\d\S*)', line):
+        if not re.fullmatch(r'\d+(?:\.\d+)?', token):
+            sys.exit(f"Shot {count}: malformed cue @{token}")
+        cue = D(token)
+        if not a <= cue < b or frame(cue) >= frame(b):
+            sys.exit(f"Shot {count}: cue @{token} outside playable shot")
+        if frame(cue) <= previous:
+            sys.exit(f"Shot {count}: cue @{token} must advance at least one frame")
+        previous = frame(cue)
     end = b
 if end != duration:
     sys.exit(f"Expected {duration}s, got {end}s")

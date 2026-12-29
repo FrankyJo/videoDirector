@@ -1,9 +1,9 @@
 ---
 name: video-prompt-director
-description: Interview the user, co-write a story and review a detailed timed screenplay before writing AI video prompts. Use when the user wants an AI video idea, storyboard, shot list, screenplay revision, character or reference swap, or a prompt for Kling, OpenArt, Veo, Runway, Sora or a similar model, including requests like "придумай відео", "сценарій для ролика", "промпт для відео", "раскадровка". Not for coding videos in Remotion or editing existing footage.
+description: Interview the user, co-write a story and review a detailed timed screenplay before writing AI video prompts. Use when the user wants an AI video idea, storyboard, shot list, screenplay revision, cinematic polish of an existing animation prompt, character or reference swap, or a prompt for Kling, OpenArt, Veo, Runway, Sora or a similar model, including requests like "придумай відео", "сценарій для ролика", "промпт для відео", "раскадровка". Not for coding videos in Remotion or editing existing footage.
 ---
 
-# Video Prompt Director 1.1
+# Video Prompt Director 1.2
 
 Work in the user's language. Run an interactive writers' room across turns. Never send a generation prompt, even for one shot, until the user explicitly approves the latest detailed screenplay after seeing it. This applies even with a complete brief, a supplied draft, or a request for prompt-only formatting. Do not submit jobs or spend credits.
 
@@ -25,6 +25,12 @@ Apply whichever of these the current host offers. The stages and approval rule s
 - Connected video services (Kling, OpenArt and others): read-only lookups of models, limits and parameters are allowed to verify facts. Do not call generation, upload or other tools that spend credits or change the account, even if the connector's own instructions suggest it. If the user wants to generate after stage 5, treat that as a separate request outside this skill.
 - Attached images: inspect them before assigning reference roles. For a file path, open the file with the host's read tool.
 
+## Directing pass
+
+Before drafting the screenplay, read [references/direction.md](references/direction.md) for narrative, animated or multi-shot work. Apply it again when compiling. For a single insert use only relevant checks. For a polish request compare the source and target examples by function. Preserve the supplied plot, reference roles, medium, cut times and ending unless the user authorizes changes. Borrow staging principles without importing another film's look or characters.
+
+Make the direction visible in the screenplay and carry it into generation text. Start with the emotional change across the film, then specify how the smallest visible detail makes that change legible. For pivotal shots include absolute internal beats, the acting cue, a physical or lighting consequence and a readable hold. For fast inserts protect a single contact or reveal. Surface any conflict between locked timing and requested action during review.
+
 ## Craft checks for planning and compilation
 
 1. Brief. Distinguish observed details from user descriptions. If a file cannot be inspected, use a named reference slot and never pretend to have seen or heard it.
@@ -42,4 +48,4 @@ Apply whichever of these the current host offers. The stages and approval rule s
 - For each independently generated clip give duration, required reference inputs and standalone prompt repeating essential visual locks, start state, local action cues, camera and end pose. Identify the frame to carry forward where supported. Omit this duplication for single clips or master-only requests.
 - Compact edit checklist with planned runtime, unresolved inputs and any sync uncertainty. Do not guarantee exact timing or identity.
 
-For timed projects when Python is available run scripts/check.py from this skill's own directory (not the working directory) using python3, with duration and optional fps, piping only shot lines on stdin in the form "0.00–2.50 | action". Fix errors and rerun. Otherwise check manually. Do not include internal passes or validation commands in the creative output.
+For timed projects when Python is available run scripts/check.py from this skill's own directory (not the working directory) using python3, with duration and optional fps, piping only shot lines on stdin in the form "0.00–2.50 | action". For internal beats use @1.20 in the action text (absolute seconds, chronological, inside the shot). Validate the actual final shot lines including those cues. The script checks frame ordering, not whether actions fit. Fix errors and rerun. Otherwise check manually. Do not include internal passes or validation commands in the creative output.

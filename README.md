@@ -70,3 +70,5 @@ SHOTS
 ```
 
 The expected output is `3 shots, 10.00s, 240 frames at 24 fps`. The script checks that the sequence starts at zero, has no gaps or overlaps, gives each shot at least one frame, and ends at the specified duration.
+
+For internal beats, place a space before and after each absolute cue, as in `0.00–3.00 | @0.40 She reaches. @1.20 The latch clicks.` Cues must advance by at least one frame and fall inside their shot. The [directing guide](references/direction.md) covers timing, acting and continuity checks that require judgment.
