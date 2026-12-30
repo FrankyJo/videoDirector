@@ -51,7 +51,8 @@ You can also start with a single sentence. If you have reference photos or video
 
 ## What you’ll receive
 
-- A master prompt in English by default, with dialogue preserved exactly as written.
+- A director’s treatment at screenplay review, with a shared timeline for performance or animation, camera, lighting, sound and editing. Each shot identifies the key action, how the audience will read it and what carries into the next shot.
+- After approval, a self-contained master prompt in English by default, with the approved staging, sound cues and exact dialogue.
 - If you plan to generate multiple clips separately, a standalone prompt for each clip with its duration, required references, and timing measured from the start of that clip.
 - A short editing and synchronization checklist.
 

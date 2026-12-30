@@ -35,3 +35,37 @@ Example for a three-second discovery at 12 seconds, with proposed edit cues
 Check the film once with sound mentally muted. Can the viewer tell who caused each change and why the ending matters? Then trace sound alone for unwanted gaps and competing accents. Compare each outgoing state with the next opening, including hand occupancy, costume, reflections, light spill, object count and scale. Check the original brief against the result for lost actions or accidental new story claims.
 
 Put stable rules once in the master. Use each shot for decisions specific to that moment. In standalone clips repeat only relevant locks and convert cues to local time. Keep technical edit notes separate. When space is tight remove generic praise, redundant negatives and decorative motion before cutting acting, identity, causality or the payoff.
+
+## Production brief for review and delivery
+
+Present the film as a whole first, then give the crew one shared card per editorial shot. Keep recurring rules in the treatment. In each card describe their application and any exceptions. At review write for the user. At final delivery turn the same approved decisions into direct instructions for the generator, preserving the timing and relationships between departments. For a single shot combine both levels in one compact card.
+
+### Director’s treatment
+
+- **Point of view and rhythm.** State whose experience guides the audience, what the viewer knows at the beginning and what changes by the end. Describe where the film breathes, accelerates, withholds information and releases it. Pick an image, gesture or sound that carries the idea. When it returns, specify what has changed. Preserve ambiguity when the story depends on it.
+- **Performance and design.** Define a recognizable silhouette and a characteristic way of moving for each principal. Separate fixed features from changes in posture, costume, wear, damage and fatigue. Name the specific pose or detail that must survive at the smallest intended viewing size. For animation choose an appropriate drawing or material treatment, pose clarity, timing and spacing. For live action give an actor a playable intention and physical business.
+- **Camera, space and light.** Map subject routes, camera side, practical sources and obstacles from a common viewpoint. Set the perspective and focus strategy for each dramatic phase. Explain the perceptible reason for a lens change. Use focal lengths only when useful, with a common format assumption. Track the direction, color and falloff of light on faces and surfaces. Define how the environment behaves at rest and under stress.
+- **Sound and edit.** Establish the acoustic space, listener position, recurring sound and dramatic use of silence. Identify when ambience, Foley, speech or requested music leads and which layers recede. Distinguish complete silence from dropping just one layer. Track sound across cuts. Keep spoken language, on-screen language and prompt language independent. Respect exclusions, including no speech or no music. A wordless scene should communicate its decisions through visible behavior.
+- **Execution priorities.** Identify the details that make the story intelligible and protect them when simplifying. Separate fixed requirements from proposed choices. Keep reliable editorial tasks such as exact display updates, compositing or precisely aligned Foley in the finishing notes if the generator cannot reliably execute them. Specify the clean surface, tracking landmarks or edit handles needed in the footage.
+
+### Shared shot card
+
+Give each card a stable ID, absolute interval, duration and one sentence describing the audience’s discovery. Use short labeled lines or integrated prose. Include the following information where applicable.
+
+1. **Entry and performance.** Establish the first readable pose, gaze, support and prop state. At the key time show preparation, decision, contact, response and settling as appropriate. For animation indicate where to hold a drawing, accelerate spacing or let one part follow through. For actors give a physical cue another performer can react to.
+2. **Camera and light.** State framing, relative height, axis, subject distance or perspective, focus target, movement and stopping point. Identify the background or lighting change that separates the action. If two details must read together, place them within usable focus and check occlusion. If they read in sequence, budget the shift of attention.
+3. **Sound and cut.** Anchor the audible onset to a visible event or specify a deliberate lead or delay. State what is closest, what drops away, what carries over, and where the tail ends. For speech budget a natural read, breath and response. For a silent reaction preserve the time it takes to understand it.
+4. **Exit.** Give the final image, readable hold and handoff to the next shot. Name the precise match or intentional discontinuity. Mark any downstream edit that depends on this frame.
+
+### Worked example — a wordless decision
+
+An apprentice is about to wake a sleeping bird by closing a latch. The audience discovers the apprentice’s care through the missing click. The following times are proposed for a 30 fps edit.
+
+**S04 · 06.00–09.00 · 3.00 s**
+**Performance.** The lid is already supported by the left hand. At 06.40 the right thumb begins releasing the spring catch. At 07.00 the bird’s eyelid twitches. At 07.30 the thumb stops the last few millimeters of travel. At 08.20 the thumb eases the metal tongue onto felt. Hold the compressed felt and still thumb for 0.80 s.
+**Camera and light.** Locked close view at latch height. Place the bird’s profile beside the latch at comparable depth. Keep the thumb below the eyelid silhouette. A strip of window light reveals the narrowing gap and vanishes on contact.
+**Sound and edit.** At 06.40 bring the spring creak above the steady room air. Cut the creak on the arrested motion at 07.30. At 08.20 hear only the felt brushing metal. Omit the expected snap. Carry room air into S05, which opens on the same closed lid before the hand withdraws.
+
+### Final coordination check
+
+Trace each pivotal instant across the card. Can the animator identify the pose and the part still moving, the camera operator see the contact from the specified position, and the sound editor locate its onset and tail? Can the editor cut to the next opening without losing spatial orientation or a required reaction? Resolve conflicts in the staging during review. For example, if a finger hides a critical label, move its contact to the near edge and adjust the sightline. If a loud impact masks a whispered line, shorten the tail or move the line within the available pause. Recheck every affected shot after a change. Keep these checks internal unless a real choice remains for the user.
